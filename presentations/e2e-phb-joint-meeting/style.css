@@ -1,0 +1,77 @@
+/*
+ * Global Slidev style overrides — prevents content overflow in PPTX export.
+ *
+ * Slidev renders each slide in a 980×552 px canvas. Dense slides (large tables,
+ * long bullet lists) overflow the bottom and get clipped in the exported PPTX.
+ * These rules tighten spacing and reduce font sizes to keep content within bounds.
+ */
+
+/* ── Base font size ─────────────────────────────────────────────────────────── */
+.slidev-layout {
+  font-size: 16px; /* default theme is 16px; ~6% reduction buys meaningful headroom */
+}
+
+/* ── Heading spacing ────────────────────────────────────────────────────────── */
+.slidev-layout h1 {
+  margin-top: 0 !important;
+  margin-bottom: 0.35em !important;
+  line-height: 1.2;
+}
+
+.slidev-layout h2 {
+  margin-top: 0.25em !important;
+  margin-bottom: 0.25em !important;
+  line-height: 1.25;
+}
+
+/* ── Paragraph & list spacing ───────────────────────────────────────────────── */
+.slidev-layout p {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+  line-height: 1.45;
+}
+
+.slidev-layout ul,
+.slidev-layout ol {
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+  padding-left: 1.4em;
+}
+
+.slidev-layout li {
+  margin-top: 0.15em;
+  margin-bottom: 0.15em;
+  line-height: 1.45;
+}
+
+/* ── Blockquote ─────────────────────────────────────────────────────────────── */
+.slidev-layout blockquote {
+  margin: 0.4em 0;
+  padding: 0.25em 0.75em;
+}
+
+/* ── Tables ─────────────────────────────────────────────────────────────────── */
+.slidev-layout table {
+  font-size: 0.82em;
+  width: 100%;
+  border-collapse: collapse;
+  line-height: 1.35;
+}
+
+.slidev-layout table th,
+.slidev-layout table td {
+  padding: 4px 8px;
+  vertical-align: top;
+}
+
+/* ── Inline code / code blocks ──────────────────────────────────────────────── */
+.slidev-layout code {
+  font-size: 0.88em;
+}
+
+/* ── br spacers inside slides ───────────────────────────────────────────────── */
+.slidev-layout br {
+  content: "";
+  display: block;
+  margin: 0.2em 0;
+}

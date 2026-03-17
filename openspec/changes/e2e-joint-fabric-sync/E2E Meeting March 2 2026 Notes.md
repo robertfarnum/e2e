@@ -1,0 +1,9 @@
+The main topic of interest for the Pro Home team revolves around a "transfer of ownership" requirement. This use case was discussed in detail:
+
+*   During the initial installation phase, such as in new home construction, the builder would act as the anchor administrator for the fabric.
+*   Various contractors (e.g., HVAC technicians, electricians, security system installers) would be temporarily onboarded as administrators to set up their respective devices.
+*   These contractors' access could be efficiently revoked all at once by incrementing the administrator Certificate Authority Trust (CAT) version. This method allows for the removal of technician devices without needing to invalidate their individual credentials each time they come and go.
+*   A concern was raised about the potential to exhaust the administrator CAT versions, which are stored as a short integer (allowing for tens of thousands of versions).
+*   Chris clarified that an anchor transfer operation effectively resets the CAT counters to zero, creating a new fabric and thereby mitigating the concern of running out of versions.
+*   Once a property is sold, the anchor administrator role would transfer from the builder to the new homeowner's chosen ecosystem. This process allows properties to be delivered with smart home devices already connected and functional.
+*   It was highlighted that this ownership transfer mechanism would be highly beneficial for Internet Service Providers (ISPs), as it enables the transfer of service plans and equipment (like a router NIM device) to new occupants without requiring new equipment or a truck roll.

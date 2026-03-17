@@ -1,0 +1,15 @@
+{
+  "name": "e2e-phb-joint-meeting",
+  "private": true,
+  "scripts": {
+    "dev": "slidev slides.md",
+    "build": "slidev build slides.md",
+    "export-pdf": "slidev export slides.md",
+    "export-pptx": "slidev export --format pptx slides.md"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^0.50.0",
+    "@slidev/theme-default": "latest",
+    "playwright-chromium": "^1.58.2"
+  }
+}
